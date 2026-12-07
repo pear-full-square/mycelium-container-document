@@ -12,5 +12,7 @@
     "brittle": "4.5.0"
   },
   "status": "active",
-  "pending": []
+  "pending": [
+    "Renamed into mycelium-container (a folder of documents and a stream of records, each given a handler) when the request history moves to AVRO containers."
+  ]
 }
